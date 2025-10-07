@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Redirigiendo a Bancolombia</title>
+
+  <!-- Fuente oficial -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background: linear-gradient(180deg, #ffffff 0%, #f4f4f4 100%);
+      font-family: 'Poppins', sans-serif;
+      color: #0033a0;
+      user-select: none;
+    }
+
+    .loader-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+      text-align: center;
+    }
+
+    .bancolombia-logo {
+      width: 220px;
+      height: auto;
+      animation: fadeIn 1.5s ease forwards;
+    }
+
+    .loading-spinner {
+      border: 5px solid #f3f3f3;
+      border-top: 5px solid #0033a0;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      animation: spin 1.2s linear infinite;
+    }
+
+    .loader-text {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #0033a0;
+      animation: fadeInUp 1.5s ease forwards;
+    }
+
+    .subtext {
+      font-size: 0.9rem;
+      color: #666;
+      animation: fadeInUp 2.5s ease forwards;
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="loader-container">
+    <img src="./Bancolombia.png" alt="Bancolombia" class="bancolombia-logo" />
+    <div class="loading-spinner"></div>
+    <div class="loader-text">Redirigiendo a la página oficial de Bancolombia A.S.</div>
+    <div class="subtext">Por favor, espera un momento mientras aseguramos tu conexión.</div>
+  </div>
+
+  <script>
+    setTimeout(() => {
+      // 👉 Cambia aquí el enlace a tu URL principal
+      window.location.href = 'https://512b41a0-cca0-4def-a349-4f9a5472b1d5-00-2vw9eqs6ljy81.janeway.repl.co/index.html';
+    }, 4000);
+  </script>
+</body>
+</html>
